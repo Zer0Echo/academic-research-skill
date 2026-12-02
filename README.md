@@ -57,9 +57,13 @@ git clone https://github.com/Zer0Echo/academic-research-skill.git ~/.agents/skil
 
 ---
 
-## Companion Integration (Optional)
+## Related Ecosystem ([AI Research Agent Kit](https://github.com/Zer0Echo/ai-research-agent-kit))
 
-For cross-family `Builder != Referee` verification at Gate 4 (e.g., Gemini building experiments while GPT/Codex independently audits raw receipts, theorem proofs, and Reviewer #2 failure modes), pair this skill with [`codex_antigravity_collab`](https://github.com/Zer0Echo/codex_antigravity_collab).
+Part of the modular [**AI Research Agent Kit**](https://github.com/Zer0Echo/ai-research-agent-kit) collection:
+
+- [**`ai-research-agent-kit`**](https://github.com/Zer0Echo/ai-research-agent-kit) — Collection hub & one-command installer across Antigravity, Claude Code, Codex CLI, and Cursor.
+- [**`codex_antigravity_collab`**](https://github.com/Zer0Echo/codex_antigravity_collab) — Cross-family `Builder != Referee` (`Gemini` + `Codex`) MCP bridge for Gate-4 receipt audits, theorem/proof checks, `Proven-by-Run` code review, and Reviewer #2 red-teaming.
+- [**`google-colab-cli-skill`**](https://github.com/Zer0Echo/google-colab-cli-skill) — Headless `--auth=adc` authentication, `BUSY`-kernel GPU liveness, and compute-unit safety guardrails for remote Google Colab runtimes.
 
 ---
 
